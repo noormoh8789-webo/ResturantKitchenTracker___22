@@ -11,6 +11,8 @@ qt_add_executable(ResturantKitchenTrackerGUI
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    kitchenbridge.h
+    kitchenbridge.cpp
 )
 
 target_link_libraries(ResturantKitchenTrackerGUI
