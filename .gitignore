@@ -1,0 +1,83 @@
+# --- Build output ---
+build/
+build-*/
+out/
+cmake-build-*/
+bin/
+Debug/
+Release/
+
+# --- CMake generated files ---
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+
+# --- Compiled objects, libraries, executables ---
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.exp
+*.gch
+*.pch
+
+# --- Qt generated files ---
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.autosave
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*_autogen/
+.qmake.stash
+Makefile*
+*.qm
+object_script.*
+
+# --- Qt Creator ---
+CMakeLists.txt.user*
+.qtcreator/
+
+# --- IDE / editor files ---
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+*.sln.docstates
+*.swp
+*~
+
+# --- Package managers (if you use them) ---
+vcpkg_installed/
+.conan/
+conan.lock
+_deps/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs / local config ---
+*.log
+.env
